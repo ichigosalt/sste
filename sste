@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buat Kamu ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: sans-serif;
+      text-align: center;
+      color: #fff;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.22);
+      backdrop-filter: blur(8px);
+      padding: 28px 22px;
+      border-radius: 20px;
+      max-width: 340px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+    button {
+      margin-top: 16px;
+      padding: 10px 18px;
+      border: none;
+      border-radius: 999px;
+      background: #ff4d6d;
+      color: #fff;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    #pesan {
+      margin-top: 16px;
+      font-size: 1.05rem;
+      min-height: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hai Kamu ✨</h1>
+    <p>Ada pesan kecil yang pengen aku kasih tahu...</p>
+    <button onclick="munculPesan()">Klik di sini ❤️</button>
+    <div id="pesan"></div>
+  </div>
+
+  <script>
+    const daftarPesan = [
+      "Jujur, hariku selalu terasa lebih ringan kalau ada kabar dari kamu.",
+      "Jangan lupa makan dan istirahat ya, jangan kebanyakan begadang.",
+      "Kalau lagi capek, ceritain aja. Aku di sini kok."
+    ];
+    let index = 0;
+
+    function munculPesan() {
+      const box = document.getElementById("pesan");
+      box.textContent = daftarPesan[index % daftarPesan.length];
+      index++;
+    }
+  </script>
+</body>
+</html>
